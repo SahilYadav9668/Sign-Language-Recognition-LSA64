@@ -1,0 +1,74 @@
+
+FINAL RESEARCH FINDINGS
+============================================================
+
+PROJECT:
+Evaluating the Impact of Inter-Hand Spatial Features on
+Sign Language Recognition for Unseen Signers Using LSA64.
+
+1. BEST MODEL PERFORMANCE
+
+GRU:
+Best Configuration: E3
+Accuracy: 62.53%
+Macro-F1: 58.91%
+
+Random Forest:
+Best Configuration: E3
+Accuracy: 74.03%
+Macro-F1: 71.13%
+
+SVM:
+Best Configuration: E2
+Accuracy: 67.28%
+Macro-F1: 64.71%
+
+2. FEATURE CONFIGURATION FINDINGS
+
+Both-hand trajectories (E2) improved average Accuracy and
+Macro-F1 compared with the right-hand baseline (E1).
+
+Adding explicit inter-hand spatial features (E3) produced
+additional improvements for GRU and Random Forest.
+
+SVM achieved better results with E2 than E3.
+
+3. TWO-HANDED SIGN ANALYSIS
+
+Random Forest E3 achieved:
+Accuracy: 77.91%
+Macro-F1: 79.00%
+
+The results suggest that additional spatial information
+is useful for recognising two-handed signs.
+
+4. STATISTICAL ANALYSIS
+
+Wilcoxon signed-rank tests were conducted across ten
+held-out signers.
+
+Holm correction was applied across 18 comparisons.
+
+Random Forest E2 versus E1 showed statistically
+significant improvements in Accuracy and Macro-F1.
+
+Other comparisons did not reach the 0.05 significance
+threshold after correction.
+
+5. OVERALL CONCLUSION
+
+The experiments demonstrate that using both-hand
+trajectories improves recognition performance compared
+with the right-hand baseline.
+
+Explicit inter-hand spatial features provide additional
+benefits for some models, particularly Random Forest
+and GRU. However, their impact depends on the classifier.
+
+Random Forest with E3 achieved the strongest overall
+recognition performance.
+
+Statistical findings should be interpreted cautiously
+because the evaluation included ten held-out signers.
+
+============================================================

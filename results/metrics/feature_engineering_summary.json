@@ -1,0 +1,64 @@
+{
+    "Project": "Sign Language Recognition",
+    "Dataset": "LSA64",
+    "Total_Videos": 3200,
+    "Total_Classes": 64,
+    "Total_Signers": 10,
+    "Frames_Per_Video": 32,
+    "Feature_Configurations": {
+        "E1": {
+            "Description": "Right-hand trajectory with presence mask",
+            "Shape": [
+                3200,
+                32,
+                4
+            ],
+            "Features": 4
+        },
+        "E2": {
+            "Description": "Both-hand trajectories with presence masks",
+            "Shape": [
+                3200,
+                32,
+                8
+            ],
+            "Features": 8
+        },
+        "E3": {
+            "Description": "Both-hand trajectories and inter-hand spatial features",
+            "Shape": [
+                3200,
+                32,
+                16
+            ],
+            "Features": 16
+        }
+    },
+    "Preprocessing": {
+        "Palm_Centre_Landmarks": [
+            0,
+            5,
+            9,
+            13,
+            17
+        ],
+        "Temporal_Resampling": "Uniform frame selection",
+        "Coordinate_System": "MediaPipe image-normalized coordinates",
+        "Missing_Value_Handling": "Preserved as NaN with hand-presence masks",
+        "Temporal_Angle_Change": "Circular angle difference using atan2"
+    },
+    "Evaluation_Design": "Leave-One-Signer-Out cross-validation",
+    "Validation": {
+        "All_Datasets_Structurally_Valid": true,
+        "Infinite_Values": 0,
+        "Duplicate_Videos": 0,
+        "Unique_Classes": 64,
+        "Unique_Signers": 10
+    },
+    "Limitations": [
+        "Hand detection is inconsistent across videos.",
+        "Anatomical hand assignment requires further verification.",
+        "MediaPipe coordinates are not head-normalized.",
+        "Missing hand landmarks remain in the feature datasets."
+    ]
+}

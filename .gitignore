@@ -1,0 +1,39 @@
+﻿# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Raw LSA64 dataset videos
+data/raw/*
+!data/raw/.gitkeep
+
+# Backup feature files
+data/processed/features/*_backup.npz
+
+# Trained model checkpoints and temporary files
+*.keras
+*.h5
+*.ckpt
+*.tmp
+
+# Logs
+*.log
+
+# Temporary files
+*.bak
+*.temp

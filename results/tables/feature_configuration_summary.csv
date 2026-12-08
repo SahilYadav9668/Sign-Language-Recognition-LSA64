@@ -1,0 +1,4 @@
+Configuration,Description,Samples,Frames,Features
+E1,Right-hand trajectory,3200,32,4
+E2,Both-hand trajectories,3200,32,8
+E3,Both hands with inter-hand spatial features,3200,32,16

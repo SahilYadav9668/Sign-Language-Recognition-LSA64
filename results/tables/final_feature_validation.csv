@@ -1,0 +1,4 @@
+Configuration,Samples,Frames,Features,Missing_Values,Infinite_Values,Valid_Values,Unique_Classes,Unique_Signers,Duplicate_Videos
+E1,3200,32,4,55143,0,354457,64,10,0
+E2,3200,32,8,304650,0,514550,64,10,0
+E3,3200,32,16,1016822,0,621578,64,10,0

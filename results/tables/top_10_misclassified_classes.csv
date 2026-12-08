@@ -1,0 +1,91 @@
+Model,Configuration,Actual,Misclassification_Count
+GRU,E1,10,39
+GRU,E1,44,38
+GRU,E1,11,35
+GRU,E1,12,35
+GRU,E1,14,35
+GRU,E1,62,35
+GRU,E1,29,34
+GRU,E1,33,33
+GRU,E1,53,32
+GRU,E1,57,32
+GRU,E2,10,47
+GRU,E2,52,35
+GRU,E2,44,34
+GRU,E2,1,32
+GRU,E2,12,32
+GRU,E2,11,31
+GRU,E2,14,31
+GRU,E2,29,31
+GRU,E2,60,31
+GRU,E2,5,30
+GRU,E3,10,40
+GRU,E3,29,40
+GRU,E3,44,38
+GRU,E3,47,36
+GRU,E3,1,34
+GRU,E3,5,34
+GRU,E3,14,34
+GRU,E3,12,32
+GRU,E3,11,30
+GRU,E3,62,30
+Random Forest,E1,40,35
+Random Forest,E1,14,34
+Random Forest,E1,44,34
+Random Forest,E1,62,34
+Random Forest,E1,10,30
+Random Forest,E1,11,27
+Random Forest,E1,53,27
+Random Forest,E1,1,26
+Random Forest,E1,23,26
+Random Forest,E1,56,26
+Random Forest,E2,14,36
+Random Forest,E2,62,33
+Random Forest,E2,10,32
+Random Forest,E2,40,30
+Random Forest,E2,44,26
+Random Forest,E2,24,25
+Random Forest,E2,11,24
+Random Forest,E2,29,24
+Random Forest,E2,3,23
+Random Forest,E2,8,21
+Random Forest,E3,62,37
+Random Forest,E3,14,34
+Random Forest,E3,10,32
+Random Forest,E3,40,28
+Random Forest,E3,11,26
+Random Forest,E3,44,26
+Random Forest,E3,29,23
+Random Forest,E3,3,22
+Random Forest,E3,24,22
+Random Forest,E3,53,22
+SVM,E1,40,39
+SVM,E1,12,36
+SVM,E1,44,35
+SVM,E1,10,34
+SVM,E1,62,34
+SVM,E1,29,33
+SVM,E1,57,33
+SVM,E1,24,31
+SVM,E1,15,30
+SVM,E1,52,30
+SVM,E2,44,38
+SVM,E2,10,33
+SVM,E2,29,33
+SVM,E2,52,33
+SVM,E2,62,32
+SVM,E2,12,28
+SVM,E2,24,28
+SVM,E2,14,27
+SVM,E2,5,26
+SVM,E2,33,26
+SVM,E3,44,37
+SVM,E3,29,35
+SVM,E3,24,33
+SVM,E3,10,32
+SVM,E3,62,30
+SVM,E3,14,29
+SVM,E3,12,28
+SVM,E3,52,28
+SVM,E3,57,28
+SVM,E3,5,27

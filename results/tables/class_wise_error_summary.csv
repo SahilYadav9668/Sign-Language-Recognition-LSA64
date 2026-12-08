@@ -1,0 +1,573 @@
+Model,Configuration,Actual,Misclassification_Count
+GRU,E1,10,39
+GRU,E1,44,38
+GRU,E1,11,35
+GRU,E1,12,35
+GRU,E1,14,35
+GRU,E1,62,35
+GRU,E1,29,34
+GRU,E1,33,33
+GRU,E1,53,32
+GRU,E1,57,32
+GRU,E1,24,31
+GRU,E1,40,31
+GRU,E1,47,31
+GRU,E1,1,30
+GRU,E1,15,30
+GRU,E1,39,29
+GRU,E1,23,28
+GRU,E1,5,27
+GRU,E1,52,27
+GRU,E1,58,26
+GRU,E1,27,25
+GRU,E1,36,25
+GRU,E1,61,25
+GRU,E1,35,24
+GRU,E1,48,24
+GRU,E1,59,24
+GRU,E1,64,24
+GRU,E1,2,22
+GRU,E1,8,22
+GRU,E1,51,22
+GRU,E1,60,22
+GRU,E1,31,21
+GRU,E1,43,21
+GRU,E1,3,20
+GRU,E1,19,20
+GRU,E1,25,20
+GRU,E1,32,20
+GRU,E1,42,20
+GRU,E1,54,20
+GRU,E1,63,19
+GRU,E1,18,18
+GRU,E1,38,18
+GRU,E1,46,18
+GRU,E1,56,18
+GRU,E1,50,17
+GRU,E1,49,16
+GRU,E1,16,15
+GRU,E1,26,15
+GRU,E1,20,14
+GRU,E1,28,13
+GRU,E1,30,13
+GRU,E1,9,11
+GRU,E1,21,11
+GRU,E1,55,10
+GRU,E1,13,8
+GRU,E1,7,7
+GRU,E1,41,7
+GRU,E1,6,6
+GRU,E1,37,5
+GRU,E1,22,4
+GRU,E1,4,3
+GRU,E1,17,3
+GRU,E1,34,1
+GRU,E1,45,1
+GRU,E2,10,47
+GRU,E2,52,35
+GRU,E2,44,34
+GRU,E2,1,32
+GRU,E2,12,32
+GRU,E2,11,31
+GRU,E2,14,31
+GRU,E2,29,31
+GRU,E2,60,31
+GRU,E2,5,30
+GRU,E2,47,30
+GRU,E2,62,29
+GRU,E2,40,28
+GRU,E2,24,27
+GRU,E2,33,27
+GRU,E2,39,27
+GRU,E2,15,26
+GRU,E2,25,26
+GRU,E2,3,25
+GRU,E2,59,25
+GRU,E2,53,24
+GRU,E2,2,23
+GRU,E2,42,23
+GRU,E2,48,23
+GRU,E2,8,21
+GRU,E2,54,20
+GRU,E2,57,20
+GRU,E2,61,20
+GRU,E2,64,20
+GRU,E2,18,19
+GRU,E2,35,19
+GRU,E2,38,19
+GRU,E2,46,19
+GRU,E2,27,18
+GRU,E2,31,17
+GRU,E2,41,17
+GRU,E2,43,17
+GRU,E2,30,16
+GRU,E2,16,15
+GRU,E2,49,15
+GRU,E2,50,15
+GRU,E2,19,14
+GRU,E2,58,14
+GRU,E2,21,13
+GRU,E2,28,13
+GRU,E2,63,13
+GRU,E2,9,12
+GRU,E2,13,12
+GRU,E2,20,12
+GRU,E2,23,11
+GRU,E2,26,11
+GRU,E2,51,11
+GRU,E2,55,11
+GRU,E2,56,10
+GRU,E2,7,9
+GRU,E2,34,8
+GRU,E2,6,7
+GRU,E2,36,7
+GRU,E2,17,6
+GRU,E2,32,6
+GRU,E2,37,6
+GRU,E2,4,4
+GRU,E2,45,4
+GRU,E2,22,3
+GRU,E3,10,40
+GRU,E3,29,40
+GRU,E3,44,38
+GRU,E3,47,36
+GRU,E3,1,34
+GRU,E3,5,34
+GRU,E3,14,34
+GRU,E3,12,32
+GRU,E3,11,30
+GRU,E3,62,30
+GRU,E3,52,29
+GRU,E3,40,27
+GRU,E3,60,27
+GRU,E3,15,26
+GRU,E3,25,26
+GRU,E3,39,26
+GRU,E3,33,25
+GRU,E3,24,24
+GRU,E3,53,24
+GRU,E3,27,23
+GRU,E3,42,22
+GRU,E3,2,21
+GRU,E3,8,21
+GRU,E3,18,21
+GRU,E3,38,21
+GRU,E3,59,21
+GRU,E3,48,20
+GRU,E3,50,20
+GRU,E3,54,20
+GRU,E3,64,20
+GRU,E3,3,18
+GRU,E3,16,18
+GRU,E3,31,18
+GRU,E3,46,18
+GRU,E3,43,17
+GRU,E3,57,17
+GRU,E3,58,17
+GRU,E3,63,17
+GRU,E3,51,15
+GRU,E3,9,14
+GRU,E3,21,14
+GRU,E3,28,14
+GRU,E3,41,14
+GRU,E3,49,14
+GRU,E3,20,13
+GRU,E3,35,13
+GRU,E3,61,13
+GRU,E3,19,12
+GRU,E3,56,12
+GRU,E3,23,11
+GRU,E3,30,11
+GRU,E3,7,8
+GRU,E3,13,8
+GRU,E3,36,8
+GRU,E3,6,7
+GRU,E3,17,7
+GRU,E3,26,7
+GRU,E3,32,6
+GRU,E3,55,6
+GRU,E3,37,5
+GRU,E3,45,5
+GRU,E3,4,4
+GRU,E3,22,3
+GRU,E3,34,3
+Random Forest,E1,40,35
+Random Forest,E1,14,34
+Random Forest,E1,44,34
+Random Forest,E1,62,34
+Random Forest,E1,10,30
+Random Forest,E1,11,27
+Random Forest,E1,53,27
+Random Forest,E1,1,26
+Random Forest,E1,23,26
+Random Forest,E1,56,26
+Random Forest,E1,64,26
+Random Forest,E1,24,25
+Random Forest,E1,27,25
+Random Forest,E1,52,25
+Random Forest,E1,29,23
+Random Forest,E1,39,23
+Random Forest,E1,46,21
+Random Forest,E1,33,20
+Random Forest,E1,59,20
+Random Forest,E1,36,19
+Random Forest,E1,51,19
+Random Forest,E1,3,18
+Random Forest,E1,5,18
+Random Forest,E1,12,18
+Random Forest,E1,31,18
+Random Forest,E1,63,18
+Random Forest,E1,57,17
+Random Forest,E1,2,16
+Random Forest,E1,15,16
+Random Forest,E1,38,16
+Random Forest,E1,43,16
+Random Forest,E1,47,16
+Random Forest,E1,8,15
+Random Forest,E1,19,15
+Random Forest,E1,25,15
+Random Forest,E1,50,15
+Random Forest,E1,18,13
+Random Forest,E1,60,13
+Random Forest,E1,61,13
+Random Forest,E1,16,12
+Random Forest,E1,20,12
+Random Forest,E1,32,12
+Random Forest,E1,54,11
+Random Forest,E1,26,10
+Random Forest,E1,42,10
+Random Forest,E1,49,10
+Random Forest,E1,30,9
+Random Forest,E1,48,9
+Random Forest,E1,55,9
+Random Forest,E1,21,8
+Random Forest,E1,41,8
+Random Forest,E1,28,7
+Random Forest,E1,35,7
+Random Forest,E1,58,7
+Random Forest,E1,7,6
+Random Forest,E1,9,6
+Random Forest,E1,6,5
+Random Forest,E1,13,5
+Random Forest,E1,37,4
+Random Forest,E1,45,4
+Random Forest,E1,17,2
+Random Forest,E1,4,1
+Random Forest,E2,14,36
+Random Forest,E2,62,33
+Random Forest,E2,10,32
+Random Forest,E2,40,30
+Random Forest,E2,44,26
+Random Forest,E2,24,25
+Random Forest,E2,11,24
+Random Forest,E2,29,24
+Random Forest,E2,3,23
+Random Forest,E2,8,21
+Random Forest,E2,39,20
+Random Forest,E2,53,20
+Random Forest,E2,60,20
+Random Forest,E2,1,19
+Random Forest,E2,46,19
+Random Forest,E2,52,19
+Random Forest,E2,38,18
+Random Forest,E2,2,17
+Random Forest,E2,5,17
+Random Forest,E2,33,17
+Random Forest,E2,56,17
+Random Forest,E2,64,17
+Random Forest,E2,12,16
+Random Forest,E2,27,16
+Random Forest,E2,59,16
+Random Forest,E2,15,15
+Random Forest,E2,20,15
+Random Forest,E2,47,15
+Random Forest,E2,61,15
+Random Forest,E2,18,14
+Random Forest,E2,49,14
+Random Forest,E2,54,14
+Random Forest,E2,63,14
+Random Forest,E2,50,13
+Random Forest,E2,19,12
+Random Forest,E2,16,11
+Random Forest,E2,31,11
+Random Forest,E2,48,11
+Random Forest,E2,51,11
+Random Forest,E2,23,10
+Random Forest,E2,26,10
+Random Forest,E2,42,10
+Random Forest,E2,43,9
+Random Forest,E2,57,9
+Random Forest,E2,25,8
+Random Forest,E2,30,8
+Random Forest,E2,36,8
+Random Forest,E2,41,8
+Random Forest,E2,6,7
+Random Forest,E2,9,6
+Random Forest,E2,13,6
+Random Forest,E2,21,6
+Random Forest,E2,28,5
+Random Forest,E2,58,5
+Random Forest,E2,7,4
+Random Forest,E2,35,3
+Random Forest,E2,17,2
+Random Forest,E2,34,2
+Random Forest,E2,45,2
+Random Forest,E2,4,1
+Random Forest,E2,32,1
+Random Forest,E2,37,1
+Random Forest,E2,55,1
+Random Forest,E3,62,37
+Random Forest,E3,14,34
+Random Forest,E3,10,32
+Random Forest,E3,40,28
+Random Forest,E3,11,26
+Random Forest,E3,44,26
+Random Forest,E3,29,23
+Random Forest,E3,3,22
+Random Forest,E3,24,22
+Random Forest,E3,53,22
+Random Forest,E3,1,21
+Random Forest,E3,46,20
+Random Forest,E3,52,20
+Random Forest,E3,60,19
+Random Forest,E3,2,17
+Random Forest,E3,8,17
+Random Forest,E3,12,17
+Random Forest,E3,59,17
+Random Forest,E3,5,16
+Random Forest,E3,33,16
+Random Forest,E3,39,16
+Random Forest,E3,47,16
+Random Forest,E3,19,15
+Random Forest,E3,51,15
+Random Forest,E3,63,15
+Random Forest,E3,64,15
+Random Forest,E3,18,14
+Random Forest,E3,20,14
+Random Forest,E3,23,14
+Random Forest,E3,27,14
+Random Forest,E3,50,14
+Random Forest,E3,49,13
+Random Forest,E3,61,13
+Random Forest,E3,15,12
+Random Forest,E3,54,12
+Random Forest,E3,56,12
+Random Forest,E3,48,11
+Random Forest,E3,57,11
+Random Forest,E3,16,10
+Random Forest,E3,26,10
+Random Forest,E3,38,10
+Random Forest,E3,25,9
+Random Forest,E3,21,8
+Random Forest,E3,30,8
+Random Forest,E3,13,7
+Random Forest,E3,36,7
+Random Forest,E3,43,7
+Random Forest,E3,6,6
+Random Forest,E3,9,6
+Random Forest,E3,41,6
+Random Forest,E3,28,5
+Random Forest,E3,58,5
+Random Forest,E3,31,4
+Random Forest,E3,35,4
+Random Forest,E3,42,4
+Random Forest,E3,45,4
+Random Forest,E3,7,3
+Random Forest,E3,55,3
+Random Forest,E3,17,2
+Random Forest,E3,34,2
+Random Forest,E3,4,1
+Random Forest,E3,32,1
+Random Forest,E3,37,1
+SVM,E1,40,39
+SVM,E1,12,36
+SVM,E1,44,35
+SVM,E1,10,34
+SVM,E1,62,34
+SVM,E1,29,33
+SVM,E1,57,33
+SVM,E1,24,31
+SVM,E1,15,30
+SVM,E1,52,30
+SVM,E1,53,30
+SVM,E1,14,28
+SVM,E1,33,27
+SVM,E1,5,25
+SVM,E1,11,24
+SVM,E1,23,24
+SVM,E1,35,24
+SVM,E1,20,22
+SVM,E1,3,21
+SVM,E1,8,21
+SVM,E1,61,21
+SVM,E1,2,20
+SVM,E1,43,20
+SVM,E1,56,20
+SVM,E1,60,20
+SVM,E1,47,19
+SVM,E1,50,19
+SVM,E1,25,18
+SVM,E1,38,18
+SVM,E1,64,18
+SVM,E1,19,17
+SVM,E1,36,17
+SVM,E1,42,17
+SVM,E1,1,16
+SVM,E1,27,16
+SVM,E1,28,16
+SVM,E1,51,16
+SVM,E1,46,15
+SVM,E1,48,15
+SVM,E1,49,15
+SVM,E1,18,14
+SVM,E1,31,14
+SVM,E1,63,14
+SVM,E1,32,13
+SVM,E1,39,13
+SVM,E1,55,13
+SVM,E1,58,13
+SVM,E1,59,13
+SVM,E1,16,12
+SVM,E1,26,12
+SVM,E1,9,10
+SVM,E1,21,10
+SVM,E1,41,10
+SVM,E1,54,10
+SVM,E1,6,8
+SVM,E1,4,7
+SVM,E1,30,7
+SVM,E1,37,7
+SVM,E1,7,5
+SVM,E1,13,5
+SVM,E1,45,4
+SVM,E1,17,2
+SVM,E1,22,2
+SVM,E1,34,1
+SVM,E2,44,38
+SVM,E2,10,33
+SVM,E2,29,33
+SVM,E2,52,33
+SVM,E2,62,32
+SVM,E2,12,28
+SVM,E2,24,28
+SVM,E2,14,27
+SVM,E2,5,26
+SVM,E2,33,26
+SVM,E2,40,26
+SVM,E2,57,26
+SVM,E2,3,24
+SVM,E2,11,24
+SVM,E2,50,24
+SVM,E2,56,24
+SVM,E2,1,23
+SVM,E2,15,22
+SVM,E2,48,21
+SVM,E2,60,20
+SVM,E2,38,19
+SVM,E2,8,18
+SVM,E2,25,17
+SVM,E2,35,17
+SVM,E2,53,17
+SVM,E2,54,17
+SVM,E2,64,17
+SVM,E2,19,16
+SVM,E2,20,16
+SVM,E2,43,16
+SVM,E2,46,16
+SVM,E2,58,16
+SVM,E2,51,15
+SVM,E2,18,14
+SVM,E2,23,14
+SVM,E2,39,14
+SVM,E2,47,14
+SVM,E2,49,14
+SVM,E2,27,13
+SVM,E2,2,12
+SVM,E2,21,12
+SVM,E2,26,12
+SVM,E2,36,12
+SVM,E2,61,12
+SVM,E2,7,11
+SVM,E2,16,11
+SVM,E2,28,11
+SVM,E2,31,11
+SVM,E2,41,11
+SVM,E2,42,11
+SVM,E2,9,10
+SVM,E2,59,10
+SVM,E2,6,9
+SVM,E2,63,9
+SVM,E2,30,8
+SVM,E2,4,7
+SVM,E2,13,6
+SVM,E2,32,6
+SVM,E2,55,5
+SVM,E2,34,3
+SVM,E2,37,3
+SVM,E2,45,3
+SVM,E2,17,2
+SVM,E2,22,2
+SVM,E3,44,37
+SVM,E3,29,35
+SVM,E3,24,33
+SVM,E3,10,32
+SVM,E3,62,30
+SVM,E3,14,29
+SVM,E3,12,28
+SVM,E3,52,28
+SVM,E3,57,28
+SVM,E3,5,27
+SVM,E3,33,27
+SVM,E3,53,27
+SVM,E3,15,25
+SVM,E3,56,25
+SVM,E3,60,24
+SVM,E3,1,23
+SVM,E3,8,23
+SVM,E3,3,22
+SVM,E3,11,21
+SVM,E3,49,21
+SVM,E3,50,21
+SVM,E3,61,21
+SVM,E3,35,20
+SVM,E3,40,20
+SVM,E3,48,20
+SVM,E3,58,20
+SVM,E3,25,19
+SVM,E3,43,19
+SVM,E3,20,17
+SVM,E3,39,17
+SVM,E3,51,17
+SVM,E3,63,17
+SVM,E3,19,16
+SVM,E3,23,16
+SVM,E3,31,16
+SVM,E3,45,16
+SVM,E3,46,16
+SVM,E3,47,15
+SVM,E3,64,15
+SVM,E3,2,14
+SVM,E3,27,14
+SVM,E3,38,14
+SVM,E3,54,14
+SVM,E3,36,13
+SVM,E3,42,13
+SVM,E3,41,12
+SVM,E3,9,11
+SVM,E3,16,11
+SVM,E3,18,11
+SVM,E3,21,11
+SVM,E3,28,11
+SVM,E3,59,11
+SVM,E3,26,10
+SVM,E3,7,9
+SVM,E3,32,9
+SVM,E3,6,8
+SVM,E3,30,7
+SVM,E3,13,6
+SVM,E3,4,5
+SVM,E3,55,4
+SVM,E3,17,3
+SVM,E3,22,2
+SVM,E3,34,2
+SVM,E3,37,2

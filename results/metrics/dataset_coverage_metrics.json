@@ -1,0 +1,9 @@
+{
+    "Total_Class_Subject_Combinations": 640,
+    "Complete_Combinations": 640,
+    "Incomplete_Combinations": 0,
+    "Expected_Repetitions_Per_Combination": 5,
+    "Minimum_Repetitions": 5,
+    "Maximum_Repetitions": 5,
+    "Dataset_Complete": true
+}

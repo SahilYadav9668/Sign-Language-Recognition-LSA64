@@ -1,0 +1,10 @@
+{
+    "Total_Videos": 3200,
+    "Average_Frames_Per_Video": 127.78125,
+    "Average_Left_Hand_Coverage": 18.848941086623903,
+    "Average_Right_Hand_Coverage": 82.1276341108882,
+    "Videos_With_No_Left_Hand": 1768,
+    "Videos_With_No_Right_Hand": 68,
+    "Videos_With_Low_Left_Coverage": 2616,
+    "Videos_With_Low_Right_Coverage": 437
+}

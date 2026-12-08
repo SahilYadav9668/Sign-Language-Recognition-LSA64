@@ -1,0 +1,4 @@
+Model,E2_vs_E1_Accuracy_Improved,E3_vs_E1_Accuracy_Improved,E3_vs_E2_Accuracy_Improved,E2_vs_E1_Macro_F1_Improved,E3_vs_E1_Macro_F1_Improved,E3_vs_E2_Macro_F1_Improved
+GRU,7,8,4,7,8,5
+Random Forest,10,9,6,10,9,6
+SVM,9,7,2,9,8,2

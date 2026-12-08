@@ -1,0 +1,9 @@
+Quality_Check,Result,Status
+Total Videos,3200,Passed
+Unique Sign Classes,64,Passed
+Unique Subjects,10,Passed
+Repetitions Per Class-Subject,5,Passed
+Missing Class-Subject Combinations,0,Passed
+Invalid Filenames,0,Passed
+Consistent Video Resolution,1920x1080,Passed
+Consistent Frame Rate,59.94 FPS,Passed
